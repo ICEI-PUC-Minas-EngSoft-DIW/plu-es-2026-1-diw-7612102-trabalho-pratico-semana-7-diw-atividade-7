@@ -11,4 +11,4 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ![Imagem do console](console.png)
 
-(*) Utilize as ferramentas do desenvolvedor do seu navegador para colocar no modo reponsivo, escolha um celular qualquer e recarregue a página antes de tirar o print. 
+(*) Utilize as ferramentas do desenvolvedor do seu navegador para colocar no modo reponsivo, escolha um celular qualquer e recarregue a página antes de tirar o print
